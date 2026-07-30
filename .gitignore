@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# SnowSQL / credentials
+.snowsql/
+*.snowsql
+config
+*.env
+.env
+
+# Editor
+.vscode/
+.idea/
+*.swp
